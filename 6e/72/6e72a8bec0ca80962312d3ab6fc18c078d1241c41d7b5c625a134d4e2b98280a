@@ -246,6 +246,8 @@
 
 - Reuse inventory container readers and the retained root descriptor during release-exposure inspection, preserving selected-file identity and retryable cleanup. [#19314](https://github.com/morluto/rea/pull/19314). Thanks @xu91102.
 
+- Preserve build paths from large Go linker argument lists in release-exposure audits. [#19805](https://github.com/morluto/rea/pull/19805). Thanks @ShuaixinHuang01.
+
 - Skip cancelled APK signature requests at queue handoff so the next live request can use the scan slot. [#19461](https://github.com/morluto/rea/pull/19461). Thanks @ShuaixinHuang.
 
 - Add reading progress, section links and optional contents to new reading-page scaffolds, with shared print styles. [#3258](https://github.com/morluto/rea/pull/3258). Thanks @ShreyanshJain105.
@@ -269,6 +271,8 @@
 - Refuse Evidence and snapshot overwrites when the destination changes during staging. [#19407](https://github.com/morluto/rea/issues/19407). Thanks @PCTEJA.
 
 - Report `none` as the source when `rea config --get` has no provider setting value. [#14040](https://github.com/morluto/rea/pull/14040). Thanks @KrishPatel1905.
+
+- Forward caller cancellation to pending Windows snapshot copies and preserve native error details. [#19790](https://github.com/morluto/rea/pull/19790). Thanks @ShuaixinHuang.
 
 - Resolve Windows Git executables on PATH before MCP registration, skipping relative search entries and batch launchers. [#15129](https://github.com/morluto/rea/pull/15129). Thanks @Adolanium.
 
@@ -336,6 +340,8 @@
 
 - Use the Microsoft Store Claude Desktop configuration after the app moves its data to Claude-Data. [#19237](https://github.com/morluto/rea/pull/19237). Thanks @hwangsihu.
 
+- Report successful `rea capabilities` and `rea providers` results with exit code 0 when their status data includes an error report. [#19802](https://github.com/morluto/rea/pull/19802). Thanks @2SinceJuly.
+
 - Honor the selected CLI output stream for terminal presentation, including agent-only results and formatted errors.
 
 - Load artifact comparison commands only when requested, reducing inventory discovery startup work. [#17915](https://github.com/morluto/rea/pull/17915).
@@ -343,6 +349,8 @@
 - Explain which endpoint forms each browser and Node.js Inspector tool accepts when validation refuses an endpoint. [#19397](https://github.com/morluto/rea/pull/19397). Thanks @FrosterDL.
 
 - Cancel CDP discovery and its HTTP request when another listener stops the abort event. [#19656](https://github.com/morluto/rea/pull/19656). Thanks @ShuaixinHuang.
+
+- Keep shared browser connections usable after screenshots and observations by skipping cleanup commands for domains the session never tried to enable. [#18956](https://github.com/morluto/rea/issues/18956).
 
 - Classify JavaScript parent result-budget refusals as observed exhaustion so callers can distinguish them from adjustable budgets. [#19412](https://github.com/morluto/rea/pull/19412). Thanks @sx4im.
 
@@ -445,6 +453,8 @@
 - Resolve TypeScript ambient namespace and global declarations, and preserve writes through qualified import aliases in JavaScript application analysis. [#19012](https://github.com/morluto/rea/pull/19012). Thanks @rekcilyssup.
 
 - Bound model-artifact pages by their serialized size while preserving every selected row, including isolated oversized rows and subsequent pages. [#18523](https://github.com/morluto/rea/pull/18523). Thanks @xu91102.
+
+- Report missing Linux, macOS and Windows process helpers in MCP session status for JavaScript analysis and terminal capture. Windows checks for the worker's required native controls and reuses the native inspection between status calls. Saved comparisons and built-in readers remain usable.
 
 - Point JavaScript recovery refusals on unsupported hosts to the manual workflow for analyzing recovered modules. [#11750](https://github.com/morluto/rea/pull/11750). Thanks @ID-VerNe.
 
